@@ -1,0 +1,20 @@
+{
+  "name": "lexington-hotel-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Direct booking, operations, CRM, payments, and reporting platform for Lexington Hotel Narok.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @lexington/web run dev",
+    "dev:web": "npm --workspace @lexington/web run dev",
+    "build": "npm --workspace @lexington/shared run build && npm --workspace @lexington/web run build",
+    "check": "npm --workspace @lexington/shared run typecheck && npm --workspace @lexington/web run typecheck",
+    "preview": "npm --workspace @lexington/web run preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
