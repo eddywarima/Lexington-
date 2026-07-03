@@ -1,9 +1,0 @@
-node_modules/
-dist/
-.expo/
-.expo-shared/
-web-build/
-*.log
-.env
-.env.*
-!.env.example
